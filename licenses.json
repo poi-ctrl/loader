@@ -162,8 +162,8 @@
     "expired": "lifetime",
     "device_id": null
   },
-  "POI": {
-    "password": "123",
+  "NANDA": {
+    "password": "nanda01",
     "status": "active",
     "expired": "lifetime",
     "device_id": null
