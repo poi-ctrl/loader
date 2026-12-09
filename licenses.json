@@ -78,8 +78,8 @@
     "expired": "lifetime",
     "device_id": null
   },
-  "OWNER": {
-    "password": "123",
+  "LEXSA": {
+    "password": "12345",
     "status": "active",
     "expired": "lifetime",
     "device_id": null
